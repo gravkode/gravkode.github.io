@@ -18,6 +18,7 @@
 - [Ableton Link on the FM-1](https://gravkode.github.io/gravkode-fm1/en/link/): One tempo, beat and start for the FM-1, Ableton Live, phone apps and other FM-1s: over the cable, a router or the FM-1's own network.
 - [USB audio: ten channels](https://gravkode.github.io/gravkode-fm1/en/usb/): The FM-1 as a sound card: the mix and eight separate tracks into a DAW, the computer's sound back. Setting up Ableton Live and macOS.
 - [Sound demos](https://gravkode.github.io/gravkode-fm1/en/music/): Music the FM-1 plays by itself with Terykons: six styles, a demo and a whole song in each, how every piece is made, and comparisons at matched loudness.
+- [Visuals for the FM-1](https://gravkode.github.io/gravkode-fm1/en/visuals/): Four full-screen scenes drawn by the notes of the FM-1: terricons, a mine shaft, coal dust and the towns of Donetsk region. Chrome or Edge, a USB cable, a projector.
 - [Factory packs](https://gravkode.github.io/gravkode-fm1/en/packs/): Packs of music to put into the FM-1 from the browser, and the 216 factory sounds in four banks, listed by category and engine.
 
 ## Help
