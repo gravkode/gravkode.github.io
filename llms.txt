@@ -1,6 +1,6 @@
 # Terykons
 
-> Terykons is free, open-source firmware (GPL-3.0-only) for the M-VAVE FM-1, a pocket hardware synthesizer. It turns the FM-1 into an eight-track groovebox: 27 sound engines from Mutable Instruments Plaits, a sequencer of up to 64 steps with parameter locks, songs, a mixer, effects, ten channels of USB audio, MIDI and Ableton Link. The current version is 1.10.0. By GRAVCODE.
+> Terykons is free, open-source firmware (GPL-3.0-only) for the M-VAVE FM-1, a pocket hardware synthesizer. It turns the FM-1 into an eight-track groovebox: 27 sound engines from Mutable Instruments Plaits, a sequencer of up to 64 steps with parameter locks, songs, a mixer, effects, ten channels of USB audio, MIDI and Ableton Link. The current version is 1.11.0. By GRAVCODE.
 
 - It runs on the M-VAVE FM-1 only. It is not a plugin and not an app for a computer or a phone.
 - It is unofficial: Terykons is not affiliated with M-VAVE, Mutable Instruments or Ableton. "FM-1" here is always M-VAVE's instrument.
@@ -161,7 +161,7 @@
 
 ## Optional
 
-- [Changelog](https://gravkode.github.io/gravkode-fm1/en/changelog/): Terykons, version by version: Bluetooth headphones, Ableton Link, Song Mode, GLUE and EQ, patterns with their own sounds, LIVE and what came before.
+- [Changelog](https://gravkode.github.io/gravkode-fm1/en/changelog/): Terykons, version by version: Euclidean rhythms, Bluetooth headphones, Ableton Link, Song Mode, GLUE and EQ, patterns with their own sounds, LIVE and more.
 - [Towns you can hear](https://gravkode.github.io/gravkode-fm1/en/story/): The author of Terykons is from Toretsk, a town the Russian army destroyed. The firmware's sounds carry the names of the towns of the Donetsk region.
 - [Українською](https://gravkode.github.io/gravkode-fm1/)
 - [Русский](https://gravkode.github.io/gravkode-fm1/ru/)
