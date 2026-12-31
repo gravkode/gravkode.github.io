@@ -1,25 +1,25 @@
 # Terykons
 
-> Terykons is free, open-source firmware (GPL-3.0-only) for the M-VAVE FM-1, a pocket hardware synthesizer. It turns the FM-1 into an eight-track groovebox: 27 sound engines from Mutable Instruments Plaits, a sequencer of up to 64 steps with parameter locks, songs, a mixer, effects, ten channels of USB audio, MIDI and Ableton Link. The current version is 1.13.0. By GRAVCODE.
+> Terykons is free, open-source firmware (GPL-3.0-only) for the M-VAVE FM-1, a pocket hardware synthesizer. It turns the FM-1 into an eight-track groovebox: 27 sound engines from Mutable Instruments Plaits, a sequencer of up to 64 steps with parameter locks, songs, a mixer, effects, ten channels of USB audio, MIDI and Ableton Link. The current version is 1.14.0. By GRAVCODE.
 
 - It runs on the M-VAVE FM-1 only. It is not a plugin and not an app for a computer or a phone.
 - It is unofficial: Terykons is not affiliated with M-VAVE, Mutable Instruments or Ableton. "FM-1" here is always M-VAVE's instrument.
 - It costs nothing. It is installed from a web page over a USB cable, in Chrome or Edge; the factory firmware can be put back from the same page.
 - The whole firmware also runs in a browser tab, so it can be tried without the hardware.
-- Tracks: four synth tracks (S1 to S4) and four drum tracks (D1 to D4). Factory sounds: 216.
+- Tracks: four synth tracks (S1 to S4) and four drum tracks (D1 to D4). Factory sounds: 195.
 - The site is in Ukrainian, English, Russian, Spanish, French and German. Source code: https://github.com/gravkode/gravkode-fm1
 
 ## The instrument
 
-- [What an FM-1 can do with Terykons](https://gravkode.github.io/gravkode-fm1/en/features/): What Terykons gives the FM-1: 24 synth engines, a sequencer with locks, songs, a mixer, effects, LIVE, USB audio, MIDI and Ableton Link.
+- [What an FM-1 can do with Terykons](https://gravkode.github.io/gravkode-fm1/en/features/): What Terykons gives the FM-1: 21 synth engines, a sequencer with locks, songs, a mixer, effects, LIVE, USB audio, MIDI and Ableton Link.
 - [Sound engines](https://gravkode.github.io/gravkode-fm1/en/engines/): The 27 Mutable Instruments Plaits engines on the FM-1: what each sounds like, what it is good for, its knobs and factory sounds.
-- [LIVE: the whole mix in your hands](https://gravkode.github.io/gravkode-fm1/en/live/): LIVE on the FM-1: two scenes with a morph, macros, four mute groups and a DJ filter. How to set it up and how to play it.
+- [LIVE: the whole mix in your hands](https://gravkode.github.io/gravkode-fm1/en/live/): LIVE on the FM-1: hold FX on any page for mutes, solos, four beat cuts, loops, a tape stop and a filter over the whole mix.
 - [Song Mode: a song made of patterns](https://gravkode.github.io/gravkode-fm1/en/song/): Song Mode on the FM-1: up to 64 rows, repeats, mutes in every row and arranging live with REC.
 - [Ableton Link on the FM-1](https://gravkode.github.io/gravkode-fm1/en/link/): One tempo, beat and start for the FM-1, Ableton Live, phone apps and other FM-1s: over the cable, a router or the FM-1's own network.
 - [USB audio: ten channels](https://gravkode.github.io/gravkode-fm1/en/usb/): The FM-1 as a sound card: the mix and eight separate tracks into a DAW, the computer's sound back. Setting up Ableton Live and macOS.
 - [Sound demos](https://gravkode.github.io/gravkode-fm1/en/music/): Music the FM-1 plays by itself with Terykons: six styles, a demo and a whole song in each, how every piece is made, and comparisons at matched loudness.
 - [Visuals for the FM-1](https://gravkode.github.io/gravkode-fm1/en/visuals/): Five full-screen scenes drawn by the notes of the FM-1: terricons, a mine shaft, coal dust, a fern and an oscilloscope. Chrome or Edge, a USB cable, a projector.
-- [Factory packs](https://gravkode.github.io/gravkode-fm1/en/packs/): Packs of music to put into the FM-1 from the browser, and the 216 factory sounds in four banks, listed by category and engine.
+- [Factory packs](https://gravkode.github.io/gravkode-fm1/en/packs/): Packs of music to put into the FM-1 from the browser, and the 195 factory sounds in four banks, listed by category and engine.
 
 ## Help
 
@@ -75,7 +75,7 @@
 - [Effects: HALL, TAPE, ECHO](https://gravkode.github.io/gravkode-fm1/en/docs/manual/effects/): Effects and mastering
 - [Master: DRIVE, GLUE, EQ, GAIN](https://gravkode.github.io/gravkode-fm1/en/docs/manual/master/): Effects and mastering
 - [Mastering: three ready recipes](https://gravkode.github.io/gravkode-fm1/en/docs/manual/mastering/): Effects and mastering
-- [LIVE: four knobs and two scenes](https://gravkode.github.io/gravkode-fm1/en/docs/manual/live/): LIVE
+- [LIVE: the whole mix in your hands](https://gravkode.github.io/gravkode-fm1/en/docs/manual/live/): LIVE
 - [Playing live](https://gravkode.github.io/gravkode-fm1/en/docs/manual/performing/): LIVE
 - [MIDI: notes, knobs, tempo](https://gravkode.github.io/gravkode-fm1/en/docs/manual/midi/): MIDI and USB
 - [Bluetooth: MIDI and sound](https://gravkode.github.io/gravkode-fm1/en/docs/manual/bluetooth/): MIDI and USB
@@ -148,10 +148,10 @@
 - [Intro and breakdown](https://gravkode.github.io/gravkode-fm1/en/academy/intro-breakdown/): Out of one finished pattern, make an intro with the mute keys and then a breakdown where you miss the low end with your body.
 - [Build-up and drop](https://gravkode.github.io/gravkode-fm1/en/academy/buildup-drop/): A roll, a noise, one empty beat and the hit: how to bring the low end back so that the whole room waits for it.
 - [A whole piece in Song Mode](https://gravkode.github.io/gravkode-fm1/en/academy/song-mode/): Four patterns, seven rows and one key: a minute of hard techno that plays itself from the intro to the end.
-- [Two scenes](https://gravkode.github.io/gravkode-fm1/en/academy/two-scenes/): A groove and a break on one knob: two scenes and the road between them.
-- [Musical morphing](https://gravkode.github.io/gravkode-fm1/en/academy/musical-morph/): A pair of scenes where the whole road sounds: the kick stays, the melody grows teeth, the chords step back.
-- [Programming your macros](https://gravkode.github.io/gravkode-fm1/en/academy/macros/): Two knobs made for one track: HEAT sets the acid on fire, SPACE throws it into the echo and moves the kick back.
-- [Playing with MUTE groups](https://gravkode.github.io/gravkode-fm1/en/academy/mute-groups/): Four white keys in place of an arrangement: drums, bass, a break with no low end, and the drop.
+- [LIVE under one finger](https://gravkode.github.io/gravkode-fm1/en/academy/live-mutes/): Hold FX and the whole mix is under your hand: a break, a drop and a solo with nothing programmed.
+- [Cuts and loops in real time](https://gravkode.github.io/gravkode-fm1/en/academy/cuts-loops/): Eight white keys chop, repeat and brake the finished mix, always in time with the song.
+- [Four knobs for the whole mix](https://gravkode.github.io/gravkode-fm1/en/academy/four-knobs/): Filter, space and heat over the whole mix at once, and one key that puts it all back.
+- [Break and drop with both hands](https://gravkode.github.io/gravkode-fm1/en/academy/break-drop/): One hand on the mutes, the other on the effects: a break with no low end, a run-up and a drop right on the one.
 - [Preparing a live set](https://gravkode.github.io/gravkode-fm1/en/academy/live-set/): Two tracks in one key, one tempo for both, matched levels, and a transition your hands know by heart.
 - [Recording eight tracks into a DAW](https://gravkode.github.io/gravkode-fm1/en/academy/record-tracks/): One USB cable, ten inputs: the finished mix and every track by itself, right on the grid.
 - [In sync with Ableton Live](https://gravkode.github.io/gravkode-fm1/en/academy/live-sync/): Live leads, the FM-1 plays: one button starts both, the tempo is shared, verse and chorus come in as the timeline says.
